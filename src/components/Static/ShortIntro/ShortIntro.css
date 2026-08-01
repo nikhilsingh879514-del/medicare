@@ -1,0 +1,183 @@
+/* ===========================
+   Short Intro Section
+=========================== */
+
+ .intro-container{
+    width:100%;
+    padding:100px 0;
+    background:linear-gradient(135deg,#f8fbff,#eef6ff);
+    overflow:hidden;
+}
+
+.img-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* Blue Glow Effect */
+
+.img-container::before{
+    content:"";
+    position:absolute;
+    width:450px;
+    height:450px;
+    background:#0d6efd;
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:.15;
+    z-index:0;
+}
+
+.hospital-image{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:620px;
+    height:700px;
+    object-fit:cover;
+    border-radius:25px;
+    border:8px solid #fff;
+    box-shadow:
+        0 20px 50px rgba(0,0,0,.18),
+        0 0 40px rgba(13,110,253,.15);
+    transition:all .5s ease;
+}
+
+
+.hospital-image:hover{
+    transform:scale(1.03);
+}
+
+.content-box{
+    padding:20px 10px 20px 40px;
+}
+
+.section-title{
+    display:inline-block;
+    background:#0d6efd;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:20px;
+}
+
+.content-box h2{
+    font-size:42px;
+    font-weight:700;
+    color:#1f2937;
+    line-height:1.3;
+    margin-bottom:20px;
+}
+
+.content-box h2 span{
+    color:#0d6efd;
+}
+
+.content-box p{
+    font-size:17px;
+    color:#666;
+    line-height:1.9;
+    text-align:justify;
+    margin-bottom:18px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.intro-buttons{
+    display:flex;
+    gap:18px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.read-btn{
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    padding:14px 35px;
+    border-radius:50px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(13,110,253,.25);
+}
+
+.read-btn:hover{
+    background:#084298;
+    transform:translateY(-4px);
+}
+
+.contact-btn{
+    background:#fff;
+    color:#0d6efd;
+    border:2px solid #0d6efd;
+    padding:14px 35px;
+    border-radius:50px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-btn:hover{
+    background:#0d6efd;
+    color:#fff;
+    transform:translateY(-4px);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .content-box{
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    .hospital-image{
+        max-width:100%;
+        height:350px;
+    }
+
+    .content-box h2{
+        font-size:34px;
+    }
+
+    .intro-buttons{
+        justify-content:center;
+    }
+}
+
+@media(max-width:768px){
+
+    .intro-container{
+        padding:60px 15px;
+    }
+
+    .img-container{
+        justify-content:center;
+        margin-bottom:30px;
+    }
+
+    .hospital-image{
+        height:280px;
+    }
+
+    .content-box h2{
+        font-size:28px;
+    }
+
+    .content-box p{
+        font-size:15px;
+    }
+}

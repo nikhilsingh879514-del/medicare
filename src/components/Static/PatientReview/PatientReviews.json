@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "address": "Delhi",
+    "review": "Excellent treatment and caring doctors. Highly recommended."
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "address": "Lucknow",
+    "review": "Very clean hospital and friendly staff."
+  },
+  {
+    "id": 3,
+    "name": "Amit Kumar",
+    "address": "Gorakhpur",
+    "review": "Best emergency service and experienced doctors."
+  },
+  {
+    "id": 4,
+    "name": "Neha Verma",
+    "address": "Kanpur",
+    "review": "Excellent facilities and quick treatment."
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "title": "General Care",
+    "icon": "fa-solid fa-user-doctor"
+  },
+  {
+    "title": "Cardiology",
+    "icon": "fa-solid fa-heart-pulse"
+  },
+  {
+    "title": "Neurology",
+    "icon": "fa-solid fa-brain"
+  },
+  {
+    "title": "Orthopedics",
+    "icon": "fa-solid fa-bone"
+  },
+  {
+    "title": "Dental Care",
+    "icon": "fa-solid fa-tooth"
+  },
+  {
+    "title": "Eye Care",
+    "icon": "fa-solid fa-eye"
+  },
+  {
+    "title": "ENT Specialist",
+    "icon": "fa-solid fa-ear-listen"
+  },
+  {
+    "title": "Pediatrics",
+    "icon": "fa-solid fa-baby"
+  },
+  {
+    "title": "Gynecology",
+    "icon": "fa-solid fa-person-pregnant"
+  },
+  {
+    "title": "Emergency Care",
+    "icon": "fa-solid fa-truck-medical"
+  },
+  {
+    "title": "Ambulance Service",
+    "icon": "fa-solid fa-ambulance"
+  },
+  {
+    "title": "Laboratory",
+    "icon": "fa-solid fa-flask"
+  },
+  {
+    "title": "Pharmacy",
+    "icon": "fa-solid fa-pills"
+  },
+  {
+    "title": "X-Ray Service",
+    "icon": "fa-solid fa-x-ray"
+  },
+  {
+    "title": "MRI Scan",
+    "icon": "fa-solid fa-magnet"
+  },
+  {
+    "title": "Blood Bank",
+    "icon": "fa-solid fa-droplet"
+  },
+  {
+    "title": "ICU Care",
+    "icon": "fa-solid fa-bed-pulse"
+  },
+  {
+    "title": "Vaccination",
+    "icon": "fa-solid fa-syringe"
+  },
+  {
+    "title": "Nutrition",
+    "icon": "fa-solid fa-apple-whole"
+  },
+  {
+    "title": "Physiotherapy",
+    "icon": "fa-solid fa-person-walking"
+  }
+]

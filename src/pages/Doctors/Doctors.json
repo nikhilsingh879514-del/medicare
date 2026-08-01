@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "image": "im1.jpeg",
+    "name": "Dr. Vishal Singh",
+    "specialist": "Cardiologist",
+    "qualification": "MBBS, MD (Cardiology)",
+    "experience": "15+ Years Experience",
+    "rating": "4.9",
+    "patients": "5000+ Patients Treated",
+    "timing": "09:00 AM - 02:00 PM",
+    "fee": "₹700"
+  },
+  {
+    "id": 2,
+    "image": "im2.jpeg",
+    "name": "Dr. Papu Singh thakur",
+    "specialist": "Neurologist",
+    "qualification": "MBBS, DM (Neurology)",
+    "experience": "12+ Years Experience",
+    "rating": "4.8",
+    "patients": "4200+ Patients Treated",
+    "timing": "10:00 AM - 04:00 PM",
+    "fee": "₹900"
+  },
+  {
+    "id": 3,
+    "image": "im3.jpeg",
+    "name": "Dr. Mathur Singh",
+    "specialist": "Orthopedic Surgeon",
+    "qualification": "MBBS, MS (Orthopedics)",
+    "experience": "10+ Years Experience",
+    "rating": "4.9",
+    "patients": "13800+ Patients Treated",
+    "timing": "11:00 AM - 06:00 PM",
+    "fee": "₹80000"
+  }
+]

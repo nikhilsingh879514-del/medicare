@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.doctor-section{
+    width:100%;
+    padding:90px 7%;
+    background:linear-gradient(135deg,#eef7ff,#ffffff,#f6fbff);
+}
+
+.doctor-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.doctor-heading h5{
+    color:#0d6efd;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.doctor-heading h1{
+    font-size:48px;
+    font-weight:800;
+    color:#1e293b;
+    margin:15px 0;
+}
+
+.doctor-heading p{
+    color:#64748b;
+    max-width:700px;
+    margin:auto;
+    line-height:28px;
+    font-size:17px;
+}
+
+/* Card */
+
+.doctor-card{
+    background:#fff;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+    transition:.4s;
+    height:100%;
+}
+
+.doctor-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 50px rgba(13,110,253,.25);
+}
+
+/* Image */
+
+.doctor-img{
+    width:100%;
+    height:380px;      /* Image chhoti nahi hogi */
+    object-fit:cover;  /* Full card cover */
+    display:block;
+    transition:.5s;
+}
+
+.doctor-card:hover .doctor-img{
+    transform:scale(1.05);
+}
+
+/* Content */
+
+.doctor-content{
+    padding:25px;
+}
+
+.doctor-content h3{
+    font-size:26px;
+    color:#0f172a;
+    margin-bottom:8px;
+}
+
+.doctor-content h5{
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+.doctor-content p{
+    margin:8px 0;
+    color:#555;
+    font-size:15px;
+    line-height:24px;
+}
+
+.doctor-content strong{
+    color:#111827;
+}
+
+.doctor-rating{
+    display:inline-block;
+    margin-top:10px;
+    background:#fff4d6;
+    color:#ff9800;
+    padding:8px 16px;
+    border-radius:30px;
+    font-weight:700;
+}
+
+.doctor-btn{
+    width:100%;
+    margin-top:20px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#0d6efd,#00b4db);
+    color:#fff;
+    font-size:17px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.doctor-btn:hover{
+    background:linear-gradient(90deg,#0056d2,#0097b2);
+    transform:scale(1.03);
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.doctor-heading h1{
+    font-size:38px;
+}
+
+.doctor-img{
+    height:340px;
+}
+
+}
+
+@media(max-width:768px){
+
+.doctor-section{
+    padding:70px 5%;
+}
+
+.doctor-heading h1{
+    font-size:30px;
+}
+
+.doctor-img{
+    height:300px;
+}
+
+}

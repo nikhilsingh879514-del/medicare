@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/*==========================*/
+
+.gallery-section{
+
+    width:100%;
+
+    padding:100px 8%;
+
+    background:
+    linear-gradient(135deg,#eef6ff,#ffffff,#f8fbff);
+
+}
+
+/*==========================*/
+
+.gallery-heading{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.gallery-heading span{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    background:#2563eb;
+
+    color:#fff;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.gallery-heading h1{
+
+    margin-top:20px;
+
+    font-size:52px;
+
+    font-weight:800;
+
+    color:#1f2937;
+
+}
+
+.gallery-heading p{
+
+    max-width:700px;
+
+    margin:18px auto;
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+/*==========================*/
+
+.gallery-wrapper{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.08);
+
+}
+
+/*==========================*/
+
+.gallery-wrapper img{
+
+    border-radius:20px !important;
+
+    transition:.45s ease;
+
+    cursor:pointer;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.18);
+
+}
+
+.gallery-wrapper img:hover{
+
+    transform:translateY(-10px) scale(1.04);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.35);
+
+}
+
+/*==========================*/
+
+.react-photo-album{
+
+    --react-photo-album--spacing:20px;
+
+}
+
+/*==========================*/
+
+@media(max-width:992px){
+
+.gallery-heading h1{
+
+font-size:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.gallery-section{
+
+padding:70px 5%;
+
+}
+
+.gallery-heading h1{
+
+font-size:30px;
+
+}
+
+.gallery-heading p{
+
+font-size:15px;
+
+}
+
+}

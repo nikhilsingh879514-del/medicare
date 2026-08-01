@@ -1,0 +1,178 @@
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section{
+    width:100%;
+    padding:80px 40px;
+    background:linear-gradient(135deg,#eef7ff,#ffffff,#f7fcff);
+}
+
+.Massage-container{
+    max-width: 1500px;
+    margin:auto;
+    align-items:stretch;
+}
+
+/* =========================
+   LOCATION
+========================= */
+
+.location-map{
+    width:100%;
+}
+
+.map-header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.map-header h2{
+    color:#06B6D4;
+    font-size:38px;
+    font-weight:700;
+}
+
+.map-header p{
+    color:purple;
+    font-size:18px;
+}
+
+.map-card{
+    width:100%;
+    height:720px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.map-card iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.massage-container{
+    width:100%;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+.form-top{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.form-top h1{
+    color:#0d6efd;
+    font-size:42px;
+    font-weight:700;
+}
+
+.form-top p{
+    color:#666;
+    font-size:17px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* Bootstrap row की जगह */
+.form-row{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.input-box{
+    position:relative;
+    width:100%;
+}
+
+.icon{
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#0d6efd;
+    font-size:18px;
+}
+
+.textarea-box .icon{
+    top:25px;
+    transform:none;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    border:none;
+    outline:none;
+    background:#f5f8ff;
+    border-radius:14px;
+    padding:18px 18px 18px 55px;
+    font-size:16px;
+    transition:.3s;
+    border:2px solid transparent;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+    border-color:#0d6efd;
+    background:#fff;
+    box-shadow:0 10px 25px rgba(13,110,253,.15);
+}
+
+textarea{
+    resize:none;
+    min-height:180px;
+}
+
+.send-btn{
+    width:100%;
+    border:none;
+    padding:18px;
+    border-radius:50px;
+    background:linear-gradient(90deg,#0d6efd,#00b4d8);
+    color:#fff;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.send-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(13,110,253,.25);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+.form-row{
+    grid-template-columns:1fr;
+}
+
+.map-card{
+    height: 450px;
+}
+
+.massage-container{
+    margin-top:30px;
+}
+
+}

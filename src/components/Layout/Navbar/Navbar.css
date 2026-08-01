@@ -1,0 +1,44 @@
+/* Navbar Container */
+
+.navbar-container{
+    overflow: hidden;
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+    background-color: #ffffff;
+}
+
+
+/* Topbar */
+
+.topbar-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+
+    background: linear-gradient(90deg, #0f766e, #14b8a6);
+    color: #ffffff;
+
+    padding: 10px 20px;
+
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.topbar-container h6{
+    margin: 0;
+}
+
+.topbar-container i{
+    margin-right: 8px;
+    color: #ffd700;
+}
+.brand-logo{
+  width: 100%;
+  height: 110px;
+}
+
+
+.brand-logo:hover{
+   opacity: 0.9;
+}
